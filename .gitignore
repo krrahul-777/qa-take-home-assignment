@@ -1,0 +1,8 @@
+target/
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+ui-tests/screenshots/
+ui-tests/reports/
